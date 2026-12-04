@@ -39,6 +39,10 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Validator regression tests
         run: python -m unittest discover -s runner/validation/tests -v
+      - name: Public metadata privacy and Pages links
+        run: |
+          python tools/check_publication.py
+          python tools/build_explorer.py --check
       - name: Source review and variable contract integrity
         run: python tools/validate_o6_3_contract.py
       - name: Frozen Luna development screening replay
@@ -58,6 +62,10 @@ jobs:
           assert actual == CANDIDATE_COMMIT, (actual, CANDIDATE_COMMIT)
           PY
           python -m rulelab.opus_screening verify --candidate-root .analysis-candidates/opus
+      - name: Verify UBB source quotes against the pinned originals
+        run: |
+          python docs/analysis/opus-o6-1a-audit-20261015/check_sources.py \
+            --candidate-root .analysis-candidates/opus --verify
       - name: Validate sequential Opus audit collection
         run: python tools/validate_opus_run_review.py --candidate-root .analysis-candidates/opus
       - name: Reproduce completed individual Opus source audits
@@ -73,6 +81,23 @@ jobs:
             --target policy --target data --target tests \
             --result-json "$RUNNER_TEMP/heuwirtschaft-validation.json" --pretty
           "$OPA_BIN" test --fail-on-empty adaptations/o6_3/policy adaptations/o6_3/data adaptations/o6_3/tests
+      - name: Verify all-measure Opus correction sources and native regressions
+        run: |
+          command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+          python adaptations/opus-2026/tools/check_sources.py --candidate .analysis-candidates/opus --output "$RUNNER_TEMP/opus-source-quotes.json"
+          diff -u adaptations/opus-2026/verification/source-quotes.json "$RUNNER_TEMP/opus-source-quotes.json"
+          python adaptations/opus-2026/tools/build_contracts.py --candidate .analysis-candidates/opus
+          git diff --exit-code -- adaptations/opus-2026/contracts
+          python adaptations/opus-2026/tools/replay.py --opa "$OPA_BIN" --output "$RUNNER_TEMP/opus-native-regressions.json"
+          python adaptations/opus-2026/tools/export.py --output "$RUNNER_TEMP/opus-export"
+          "$OPA_BIN" check --strict "$RUNNER_TEMP/opus-export/policy"
+          python adaptations/opus-2026/tools/replay.py --opa "$OPA_BIN" --bundle "$RUNNER_TEMP/opus-export/policy" --output "$RUNNER_TEMP/opus-export-regressions.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: opus-adaptation-validation
+          path: ${{ runner.temp }}/opus-*.json
+          if-no-files-found: ignore
       - uses: actions/upload-artifact@v4
         if: always()
         with:

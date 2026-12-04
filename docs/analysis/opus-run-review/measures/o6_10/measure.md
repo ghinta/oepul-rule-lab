@@ -10,9 +10,9 @@ Die acht Manifestquellen sind an Hash und Bytezahl gebunden. Sieben gemeinsame O
 
 ## Bindung und Ausführung
 
-Die vollständigen Bewertungen, Eingaben, Queries, vor Ausführung festgelegten Erwartungen, unveränderten nativen Beobachtungen und wörtlichen Belege stehen in [measure.json](/workspace/scratch/opus-o6-1a-source-audit/docs/analysis/opus-run-review/measures/o6_10/measure.json). Eingefrorener SHA-256: `c0804d9f97a84aab854b005bf41c315239547ff08c69d62fa6bdf5e136a16226`. Gemeinsame Sammlung, unabhängiger abschließender Replay und finale Artefaktbindungen bleiben Root/QA zugeordnet.
+Die vollständigen Bewertungen, Eingaben, Queries, vor Ausführung festgelegten Erwartungen, unveränderten nativen Beobachtungen und wörtlichen Belege stehen in [measure.json](docs/analysis/opus-run-review/measures/o6_10/measure.json). Eingefrorener SHA-256: `c0804d9f97a84aab854b005bf41c315239547ff08c69d62fa6bdf5e136a16226`. Gemeinsame Sammlung, unabhängiger abschließender Replay und finale Artefaktbindungen bleiben Root/QA zugeordnet.
 
-Jede Probe lädt `/tmp/issue-51-review-opa` mit `--strict-builtin-errors`, die vollständigen ursprünglichen Verzeichnisse `workspace/policy` und `workspace/data` sowie die native Query unter **`data.oepul.o6_10.*`**. Statische Daten bleiben unter **`data.o6_10.*`**. Dateien/Namespaces werden nicht abgeflacht oder korrigiert; Zahlen und Typen werden nicht normalisiert. Alle Erwartungen verwenden `equals` auf einer ausdrücklich abgefragten Komponente, einem Boolean oder einer Anzahl.
+Jede Probe lädt `external/issue-51-review-opa` mit `--strict-builtin-errors`, die vollständigen ursprünglichen Verzeichnisse `workspace/policy` und `workspace/data` sowie die native Query unter **`data.oepul.o6_10.*`**. Statische Daten bleiben unter **`data.o6_10.*`**. Dateien/Namespaces werden nicht abgeflacht oder korrigiert; Zahlen und Typen werden nicht normalisiert. Alle Erwartungen verwenden `equals` auf einer ausdrücklich abgefragten Komponente, einem Boolean oder einer Anzahl.
 
 Die neuen Inputs wurden vor dem Einfrieren auf Zweig- und Tatsachenkonsistenz präzisiert. Die übrige bekannte Nicht-VFH-Fläche ist als ein Hektar Dauerwiese ausdrücklich enthalten; physische Gesamtflächen entsprechen der Schlagliste. Drei Veredelungskontrollen verwenden den gespeicherten Namen `Walnuss`, damit sie tatsächlich den Veredelungszweig erreichen. **Der wörtliche Merkblattname `Walnüsse` bleibt ein gültiger freier Quellname; General prüft dessen eigene Namenslücke separat.** Der Konstruktionseingriff macht aus diesem Namen keinen Schemaproblemfall. Zwei vorher nicht erreichte Veredelungsdiagnosen werden danach korrekt 1; Queries und Sollwerte ändern sich nicht. Sonstige abgefragte Beobachtungen bleiben nach vollständiger erneuter Ausführung identisch. Der genaue Nachweis steht unter `pre_freeze_construction_revision`.
 
@@ -22,25 +22,25 @@ Der begrenzte Enum-Check prüft **3.025 vorhandene Werte** gegen das unveränder
 
 | Vollständig gelesenes Modul | Zeilen | SHA-256 |
 | --- | ---: | --- |
-| [access.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/access.rego) | 184 | `e4c5231d94c75d9dc38957120199e8e8aa17bbd09cca1c537f084f54efcbe19d` |
-| [administration.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego) | 103 | `a255620124b471e4768d7a0735efe4100b441396cf873ff1dc029489a927a721` |
-| [decision.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/decision.rego) | 47 | `c50075bda9f2feed95872522f37e8eff7ac8f89904abe9c837eff82aca014c65` |
-| [eligibility.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego) | 156 | `16a4e9600e1977501b87ae3db08b096a33a5258d4e3db6892c960c801c4beafa` |
-| [helpers.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego) | 95 | `3f28fdbc01e2cead31925cd94121db4723454df04f764a442bab9a518d71e61d` |
-| [obligations.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego) | 343 | `6c173931e79b454f8e7ee5ff424d88e645adc777222b02d01f0e1fa7a7b7fb90` |
-| [premium.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego) | 190 | `dc8b27cfd8b61735bbcdba04a11dbe24b1fa5a401038d96335ed616dc00c1a8a` |
-| [supplement.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego) | 78 | `74f0295ebc9b71f0de6554470129284226c8cdd0c804cf517a6f3c32900dad7e` |
+| [access.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/access.rego) | 184 | `e4c5231d94c75d9dc38957120199e8e8aa17bbd09cca1c537f084f54efcbe19d` |
+| [administration.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego) | 103 | `a255620124b471e4768d7a0735efe4100b441396cf873ff1dc029489a927a721` |
+| [decision.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/decision.rego) | 47 | `c50075bda9f2feed95872522f37e8eff7ac8f89904abe9c837eff82aca014c65` |
+| [eligibility.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego) | 156 | `16a4e9600e1977501b87ae3db08b096a33a5258d4e3db6892c960c801c4beafa` |
+| [helpers.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego) | 95 | `3f28fdbc01e2cead31925cd94121db4723454df04f764a442bab9a518d71e61d` |
+| [obligations.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego) | 343 | `6c173931e79b454f8e7ee5ff424d88e645adc777222b02d01f0e1fa7a7b7fb90` |
+| [premium.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego) | 190 | `dc8b27cfd8b61735bbcdba04a11dbe24b1fa5a401038d96335ed616dc00c1a8a` |
+| [supplement.rego](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego) | 78 | `74f0295ebc9b71f0de6554470129284226c8cdd0c804cf517a6f3c32900dad7e` |
 
 | Gebundene Quelle | Lektüre | SHA-256 |
 | --- | --- | --- |
-| [20241011_srl_oepul_2023.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/legal/20241011_srl_oepul_2023.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `b9b8daabcde20d6dd3dfa58987aee5c481d8993fe4b6c752fe778bc9468d4798` |
-| [20241011_srl_oepul_2023_anhaenge.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/legal/20241011_srl_oepul_2023_anhaenge.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `1f608a5a43f1f93df5f8fd542233b37d312d11fd5d0fa5164d3bd8d4b60a119a` |
-| [2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `337f679255d85af31a4d55039b448420158e0647fd3f279153c0d67f4ec3e4b8` |
-| [2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `be5ae0458262511e840119e8e654f2b1331f510da87fe97506e38d49cb19bed4` |
-| [2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `6766adb41b9ae176b9aafb1db390f67bd25cbfcc9ce249012bbfc0d7b60acca4` |
-| [2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `661072233da37d1ac62aba860e36173e83c98c85119bc6170c0a27dd7d7e435c` |
-| [o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf) | Neu: alle sechs Seiten vollständig | `cb2988f1292088ee42d90f9e0267e80ecef4ea64de64e601678335e6b1368aec` |
-| [o6_allgemeine_teilnahmebedingungen_2026_04.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_allgemeine_teilnahmebedingungen_2026_04.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `89ad678a94ad109f6ba92563be4650dd0d36a6f3599506a187b56b1398dca120` |
+| [20241011_srl_oepul_2023.pdf](sources/oepul/legal/20241011_srl_oepul_2023.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `b9b8daabcde20d6dd3dfa58987aee5c481d8993fe4b6c752fe778bc9468d4798` |
+| [20241011_srl_oepul_2023_anhaenge.pdf](sources/oepul/legal/20241011_srl_oepul_2023_anhaenge.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `1f608a5a43f1f93df5f8fd542233b37d312d11fd5d0fa5164d3bd8d4b60a119a` |
+| [2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html](sources/oepul/notices/2026/2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `337f679255d85af31a4d55039b448420158e0647fd3f279153c0d67f4ec3e4b8` |
+| [2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html](sources/oepul/notices/2026/2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `be5ae0458262511e840119e8e654f2b1331f510da87fe97506e38d49cb19bed4` |
+| [2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html](sources/oepul/notices/2026/2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `6766adb41b9ae176b9aafb1db390f67bd25cbfcc9ce249012bbfc0d7b60acca4` |
+| [2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html](sources/oepul/notices/2026/2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `661072233da37d1ac62aba860e36173e83c98c85119bc6170c0a27dd7d7e435c` |
+| [o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf) | Neu: alle sechs Seiten vollständig | `cb2988f1292088ee42d90f9e0267e80ecef4ea64de64e601678335e6b1368aec` |
+| [o6_allgemeine_teilnahmebedingungen_2026_04.pdf](sources/oepul/originals/o6_allgemeine_teilnahmebedingungen_2026_04.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktuelle Nachlese nach Zuständigkeit | `89ad678a94ad109f6ba92563be4650dd0d36a6f3599506a187b56b1398dca120` |
 
 ## Befunde
 
@@ -50,15 +50,15 @@ Die Ereignisart subsoil_loosening wird auch dann übergangen, wenn destroys_gree
 
 Einordnung: `source_temporal_consumer_gap`; Familie `EVENT_SEMANTICS`. Historische IDs: `O610-TILLAGE-ALLOWED`, `O610-TILLAGE-REESTABLISH-8W`.
 
-[obligations.rego:143–173](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:143)
+[obligations.rego:143–173](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:143)
 
-[obligations.rego:183–227](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:183)
+[obligations.rego:183–227](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:183)
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Eine Bodenbearbeitung im Begrünungszeitraum ist nur dann erlaubt, wenn dadurch die Begrünung nicht zerstört wird (z. B. Untergrund- oder Tiefenlockern) oder wenn danach die Neuanlage der Begrünung erfolgt.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Die Neuanlage der Begrünung muss innerhalb von 8 Wochen nach Umbruch der Begrünung bzw. nach einer Rodung/Neuauspflanzung der Dauerkultur erfolgen – jedoch spätestens bis zum 1. Oktober.
 
@@ -70,15 +70,15 @@ Im vollständig bekannten abgeschlossenen Kalenderjahr 2026 steht die tatsächli
 
 Einordnung: `source_temporal_consumer_gap`; Familie `TEMPORAL_SCOPE`. Historische IDs: `O610-TILLAGE-LATE-CLEARING`.
 
-[obligations.rego:175–181](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:175)
+[obligations.rego:175–181](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:175)
 
-[obligations.rego:196–243](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:196)
+[obligations.rego:196–243](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:196)
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Bei Rodung nach dem 15. September darf die Fläche bis zum folgenden Frühjahr (bis 15. Mai) unbegrünt bleiben.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 1](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 1](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Der Verpflichtungs- und Vertragszeitraum der Maßnahme beträgt grundsätzlich ein Kalenderjahr (1. Jänner bis 31. Dezember).
 
@@ -90,13 +90,13 @@ Ein ausschließlich 2024 um einen Tag verspäteter, bereits am 27. Juni 2024 abg
 
 Einordnung: `source_conditional_history_contract`; Familie `TEMPORAL_SCOPE`. Historische IDs: `O610-TILLAGE-REESTABLISH-8W`.
 
-[obligations.rego:216–227](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:216)
+[obligations.rego:216–227](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:216)
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 1](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 1](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Der Verpflichtungs- und Vertragszeitraum der Maßnahme beträgt grundsätzlich ein Kalenderjahr (1. Jänner bis 31. Dezember).
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Die Neuanlage der Begrünung muss innerhalb von 8 Wochen nach Umbruch der Begrünung bzw. nach einer Rodung/Neuauspflanzung der Dauerkultur erfolgen – jedoch spätestens bis zum 1. Oktober.
 
@@ -108,15 +108,15 @@ Der Verbraucher verlangt nur Jahr 2026 und ordnungsgemäße Anlage. Die Meldung 
 
 Einordnung: `source_only_missing_qualifier`; Familie `SOURCE_QUALIFIERS`. Historische IDs: `O610-2026-DROUGHT-GREENING`, `O610-GREEN-ALLYEAR-FULL`, `O610-GREEN-CEREAL-SHARE-50`.
 
-[obligations.rego:14–47](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:14)
+[obligations.rego:14–47](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:14)
 
-[obligations.rego:98–106](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:98)
+[obligations.rego:98–106](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:98)
 
-[2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html – HTML-Meldung](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html)
+[2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html – HTML-Meldung](sources/oepul/notices/2026/2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html)
 
 > Wegen der derzeit vielerorts trockenen Witterungsbedingungen wird heuer keine Beanstandung ausgesprochen werden, wenn eine ordnungsgemäße Begrünungsanlage erfolgt ist, jedoch der Feldaufgang keine Flächendeckung erreicht oder Ausfallgetreide wegen der bisher mangelnden Keimbedingungen die 50 %-Grenze überschreitet.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Eine Nutzung des Begrünungsaufwuchses ist nicht erlaubt. Mähgut muss auf der Fläche verbleiben und darf nicht abtransportiert werden.
 
@@ -128,23 +128,23 @@ Echte Terrassen brauchen laut Merkblatt keine Begrünung zu gewährleisten. Die 
 
 Einordnung: `source_conditional_terrace_scope`; Familie `TERRACE_SCOPE`. Historische IDs: `O610-GREEN-TERRACE-EXEMPT`, `O610-USE-BAN`, `O610-PSM-BAN-GREENING`, `O610-REMOVAL-MECHANICAL`.
 
-[obligations.rego:6–12](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6)
+[obligations.rego:6–12](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6)
 
-[obligations.rego:261–301](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:261)
+[obligations.rego:261–301](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:261)
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 2](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 2](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Bei der Bewirtschaftung von Terrassenflächen muss keine Begrünung gewährleistet sein.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Eine Nutzung des Begrünungsaufwuchses ist nicht erlaubt. Mähgut muss auf der Fläche verbleiben und darf nicht abtransportiert werden.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 4](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 4](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Auf den Begrünungen in den Fahrgassen ist vom Zeitpunkt der Anlage bis zum Umbruch der Einsatz von Pflanzenschutzmitteln nicht erlaubt.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 4](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 4](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Die Beseitigung der Begrünung in den Fahrgassen darf nur mit mechanischen Methoden (z. B. Häckseln oder Einarbeiten) erfolgen.
 
@@ -156,21 +156,21 @@ Der numerische Hangwert sowie globale Listen mit fünf Begrünungs- und vier EOP
 
 Einordnung: `prepared_evidence_boundary`; Familie `EVIDENCE_CONTRACT`. Historische IDs: `O610-SLOPE-SOURCE`, `O610-REC-GREENING`, `O610-EOP-RECORDS`.
 
-[helpers.rego:44–51](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:44)
+[helpers.rego:44–51](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:44)
 
-[obligations.rego:330–343](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:330)
+[obligations.rego:330–343](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:330)
 
-[supplement.rego:54–68](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:54)
+[supplement.rego:54–68](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:54)
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 2](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 2](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Die Hangneigung wird automatisch ausgewiesen und kann nicht geändert werden.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 3](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Über die betrieblichen Bewirtschaftungsmaßnahmen sind Aufzeichnungen zu führen, die folgende Punkte umfassen müssen: Betrieb, Feldstücksnummer und ‐bezeichnung, Schlaggröße, Datum der Rodung bzw. Neuauspflanzung der Dauerkultur, Datum der Anlage und des Umbruchs der Begrünung.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 4](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 4](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Es sind schlagbezogene Aufzeichnungen über Art und Menge der eingesetzten Organismen oder Pheromone, Belege über Zukauf, Grund und Ziel sowie Datum des Einsatzes zu führen.
 
@@ -182,17 +182,17 @@ A02 (bestehende Kultur gegenüber reiner Selbstbegrünung), A03 (deklarierte Ter
 
 Einordnung: `disclosed_interpretation_boundary`; Familie `INTERPRETATION_BOUNDARY`. Historische IDs: `O610-PREM-EOP-REDUCTION`, `O610-2026-EXIT12-EOP`, `O610-ELIG-TERRACE-SLOPE`.
 
-[supplement.rego:18–28](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:18)
+[supplement.rego:18–28](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:18)
 
-[supplement.rego:70–78](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:70)
+[supplement.rego:70–78](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:70)
 
-[administration.rego:75–82](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego:75)
+[administration.rego:75–82](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego:75)
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 6](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 6](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Der optionale Zuschlag für den Einsatz von Organismen oder Pheromonen wird im Falle einer Teilnahme des Betriebes an der Maßnahme „Insektizidverzicht Wein, Obst und Hopfen“ oder „Biologische Wirtschaftsweise“ um 50 % reduziert.
 
-[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 2](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
+[o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf S. 2](sources/oepul/originals/o6_10_erosionsschutz_wein_obst_hopfen_2025_10.pdf)
 
 > Bei der Bewirtschaftung von Terrassenflächen muss keine Begrünung gewährleistet sein.
 
@@ -220,43 +220,43 @@ Exakt **37 zugewiesene historische IDs: 18 umgesetzt, 15 teilweise und vier offe
 
 | Historische ID | Bewertung | Tatsächlicher Code |
 | --- | --- | --- |
-| `O610-MIN-AREA` | partial | [eligibility.rego:34](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:34), [access.rego:119](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/access.rego:119) |
-| `O610-ELIG-ALL-AREAS` | implemented | [eligibility.rego:34](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:34), [obligations.rego:6](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6) |
-| `O610-ELIG-TERRACE-SLOPE` | unresolved | [helpers.rego:74](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:74) |
-| `O610-ELIG-ONLY-VFH` | implemented | [eligibility.rego:31](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:31), [helpers.rego:53](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:53) |
-| `O610-SLOPE-SOURCE` | partial | [helpers.rego:44](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:44) |
-| `O610-EOP-NO-OP-PO` | implemented | [supplement.rego:9](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:9), [supplement.rego:46](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:46) |
-| `O610-GREEN-ALLYEAR-FULL` | partial | [obligations.rego:6](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6) |
-| `O610-GREEN-ESTABLISHMENT` | implemented | [obligations.rego:50](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:50) |
-| `O610-GREEN-TERRACE-EXEMPT` | partial | [obligations.rego:6](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6), [obligations.rego:261](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:261) |
-| `O610-GREEN-OPEN-STRIP` | implemented | [obligations.rego:110](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:110) |
-| `O610-GREEN-60PCT-ALT-SYSTEMS` | implemented | [obligations.rego:110](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:110) |
-| `O610-GREEN-INVALID-MULCH` | implemented | [obligations.rego:72](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:72) |
-| `O610-GREEN-INVALID-SELF` | unresolved | [obligations.rego:72](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:72) |
-| `O610-GREEN-INVALID-CEREAL-MAIZE` | implemented | [obligations.rego:88](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:88) |
-| `O610-GREEN-CEREAL-SHARE-50` | partial | [obligations.rego:31](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:31), [obligations.rego:98](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:98) |
-| `O610-GREEN-NURSE-CROP-EXC` | implemented | [obligations.rego:31](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:31) |
-| `O610-TILLAGE-ALLOWED` | partial | [obligations.rego:143](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:143), [obligations.rego:216](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:216) |
-| `O610-TILLAGE-RENEWAL-ONCE` | implemented | [obligations.rego:152](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:152), [obligations.rego:245](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:245) |
-| `O610-TILLAGE-REESTABLISH-8W` | partial | [obligations.rego:159](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:159), [obligations.rego:216](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:216) |
-| `O610-TILLAGE-LATE-CLEARING` | partial | [obligations.rego:175](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:175), [obligations.rego:196](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:196) |
-| `O610-TILLAGE-YOUNG-PLANTING` | implemented | [obligations.rego:152](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:152), [obligations.rego:245](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:245) |
-| `O610-REC-GREENING` | partial | [obligations.rego:330](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:330) |
-| `O610-REC-TEMPLATE` | implemented | [obligations.rego:330](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:330) |
-| `O610-USE-BAN` | partial | [obligations.rego:261](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:261) |
-| `O610-USE-GRAZING-EXC` | partial | [obligations.rego:270](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:270) |
-| `O610-PSM-BAN-GREENING` | partial | [obligations.rego:283](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:283) |
-| `O610-REMOVAL-MECHANICAL` | partial | [obligations.rego:292](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:292) |
-| `O610-EOP-REQ-USE` | implemented | [supplement.rego:18](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:18), [supplement.rego:46](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:46) |
-| `O610-EOP-REPLACE-PSM` | implemented | [supplement.rego:18](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:18) |
-| `O610-EOP-RECORDS` | partial | [supplement.rego:54](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:54) |
-| `O610-APP-EOP-CODE` | implemented | [supplement.rego:4](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:4), [premium.rego:45](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego:45) |
-| `O610-FRUIT-GRAFTED` | implemented | [eligibility.rego:124](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:124), [obligations.rego:305](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:305) |
-| `O610-PREM-EOP-RATE` | implemented | [premium.rego:29](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego:29) |
-| `O610-PREM-EOP-REDUCTION` | unresolved | [supplement.rego:70](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:70) |
-| `O610-PREM-BAND-2023-2024` | implemented | [premium.rego:34](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego:34) |
-| `O610-2026-DROUGHT-GREENING` | partial | [obligations.rego:14](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:14), [obligations.rego:98](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:98), [administration.rego:68](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego:68) |
-| `O610-2026-EXIT12-EOP` | unresolved | [administration.rego:75](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego:75), [supplement.rego:70](/workspace/scratch/opus-candidates-source/runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:70) |
+| `O610-MIN-AREA` | partial | [eligibility.rego:34](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:34), [access.rego:119](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/access.rego:119) |
+| `O610-ELIG-ALL-AREAS` | implemented | [eligibility.rego:34](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:34), [obligations.rego:6](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6) |
+| `O610-ELIG-TERRACE-SLOPE` | unresolved | [helpers.rego:74](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:74) |
+| `O610-ELIG-ONLY-VFH` | implemented | [eligibility.rego:31](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:31), [helpers.rego:53](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:53) |
+| `O610-SLOPE-SOURCE` | partial | [helpers.rego:44](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/helpers.rego:44) |
+| `O610-EOP-NO-OP-PO` | implemented | [supplement.rego:9](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:9), [supplement.rego:46](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:46) |
+| `O610-GREEN-ALLYEAR-FULL` | partial | [obligations.rego:6](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6) |
+| `O610-GREEN-ESTABLISHMENT` | implemented | [obligations.rego:50](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:50) |
+| `O610-GREEN-TERRACE-EXEMPT` | partial | [obligations.rego:6](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:6), [obligations.rego:261](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:261) |
+| `O610-GREEN-OPEN-STRIP` | implemented | [obligations.rego:110](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:110) |
+| `O610-GREEN-60PCT-ALT-SYSTEMS` | implemented | [obligations.rego:110](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:110) |
+| `O610-GREEN-INVALID-MULCH` | implemented | [obligations.rego:72](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:72) |
+| `O610-GREEN-INVALID-SELF` | unresolved | [obligations.rego:72](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:72) |
+| `O610-GREEN-INVALID-CEREAL-MAIZE` | implemented | [obligations.rego:88](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:88) |
+| `O610-GREEN-CEREAL-SHARE-50` | partial | [obligations.rego:31](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:31), [obligations.rego:98](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:98) |
+| `O610-GREEN-NURSE-CROP-EXC` | implemented | [obligations.rego:31](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:31) |
+| `O610-TILLAGE-ALLOWED` | partial | [obligations.rego:143](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:143), [obligations.rego:216](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:216) |
+| `O610-TILLAGE-RENEWAL-ONCE` | implemented | [obligations.rego:152](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:152), [obligations.rego:245](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:245) |
+| `O610-TILLAGE-REESTABLISH-8W` | partial | [obligations.rego:159](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:159), [obligations.rego:216](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:216) |
+| `O610-TILLAGE-LATE-CLEARING` | partial | [obligations.rego:175](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:175), [obligations.rego:196](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:196) |
+| `O610-TILLAGE-YOUNG-PLANTING` | implemented | [obligations.rego:152](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:152), [obligations.rego:245](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:245) |
+| `O610-REC-GREENING` | partial | [obligations.rego:330](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:330) |
+| `O610-REC-TEMPLATE` | implemented | [obligations.rego:330](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:330) |
+| `O610-USE-BAN` | partial | [obligations.rego:261](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:261) |
+| `O610-USE-GRAZING-EXC` | partial | [obligations.rego:270](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:270) |
+| `O610-PSM-BAN-GREENING` | partial | [obligations.rego:283](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:283) |
+| `O610-REMOVAL-MECHANICAL` | partial | [obligations.rego:292](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:292) |
+| `O610-EOP-REQ-USE` | implemented | [supplement.rego:18](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:18), [supplement.rego:46](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:46) |
+| `O610-EOP-REPLACE-PSM` | implemented | [supplement.rego:18](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:18) |
+| `O610-EOP-RECORDS` | partial | [supplement.rego:54](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:54) |
+| `O610-APP-EOP-CODE` | implemented | [supplement.rego:4](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:4), [premium.rego:45](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego:45) |
+| `O610-FRUIT-GRAFTED` | implemented | [eligibility.rego:124](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/eligibility.rego:124), [obligations.rego:305](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:305) |
+| `O610-PREM-EOP-RATE` | implemented | [premium.rego:29](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego:29) |
+| `O610-PREM-EOP-REDUCTION` | unresolved | [supplement.rego:70](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:70) |
+| `O610-PREM-BAND-2023-2024` | implemented | [premium.rego:34](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/premium.rego:34) |
+| `O610-2026-DROUGHT-GREENING` | partial | [obligations.rego:14](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:14), [obligations.rego:98](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/obligations.rego:98), [administration.rego:68](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego:68) |
+| `O610-2026-EXIT12-EOP` | unresolved | [administration.rego:75](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/administration.rego:75), [supplement.rego:70](runs/v2-o6_10-opus-5.5-high-20260925/workspace/policy/o6_10/supplement.rego:70) |
 
 ## Neue öffentliche Proben
 

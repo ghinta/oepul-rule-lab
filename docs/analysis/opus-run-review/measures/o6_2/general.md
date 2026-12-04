@@ -2,7 +2,7 @@
 
 Dieses öffentliche Entwicklungsreview betrifft ausschließlich den eingefrorenen Run `v2-o6_2-opus-5.5-high-20260930` auf Commit `e009eed4a83ff076b26eba33ac433ac2b0642621`. Es sammelt Befunde; historische Regeln, Quellen, Canonical Profile, App und Laufzeit wurden nicht verändert. Es wurden keine Modelle aufgerufen und keine privaten Sollfälle verwendet. Das Review ist keine Abnahme durch Domainexpert:innen.
 
-`contract.rego`, `eligibility.rego` und `livestock.rego` wurden vollständig geprüft, einschließlich ihrer Schnittstellen zu `common`, `decision`, `obligations` und `premium`. Die 42 zugeordneten Katalogregeln sind einzeln in [general.json](/workspace/scratch/opus-o6-1a-source-audit/docs/analysis/opus-run-review/measures/o6_2/general.json) bewertet: 18 sind unter dem jeweiligen Eingabevertrag umgesetzt, 20 teilweise umgesetzt und vier nur im Katalog vorhanden. Bewirtschaftungs-, Bildungs- und Prämienregeln außerhalb dieser Schnittstellen gehören zum gesonderten Maßnahmenreview; die vollständigen Tabellen zum Tabellenreview derselben Maßnahme.
+`contract.rego`, `eligibility.rego` und `livestock.rego` wurden vollständig geprüft, einschließlich ihrer Schnittstellen zu `common`, `decision`, `obligations` und `premium`. Die 42 zugeordneten Katalogregeln sind einzeln in [general.json](docs/analysis/opus-run-review/measures/o6_2/general.json) bewertet: 18 sind unter dem jeweiligen Eingabevertrag umgesetzt, 20 teilweise umgesetzt und vier nur im Katalog vorhanden. Bewirtschaftungs-, Bildungs- und Prämienregeln außerhalb dieser Schnittstellen gehören zum gesonderten Maßnahmenreview; die vollständigen Tabellen zum Tabellenreview derselben Maßnahme.
 
 ## Quellen und Lesedeckung
 

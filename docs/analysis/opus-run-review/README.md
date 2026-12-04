@@ -30,6 +30,11 @@ Priorisierung bereit; Umsetzung und fachliche Abnahme folgen getrennt.
 Die [maschinenlesbare Matrix](cross-run-matrix.json) und ihre
 [Dateibindungen](cross-run-matrix-provenance.json) halten die Nachweise fest.
 
+Die [Oktober-Fassung](https://github.com/ghinta/oepul-rule-lab/tree/41470a2284c9b1553db6c573b7e8da31a9343143/docs/analysis/opus-run-review) enthält die Originaldateien zu den historischen Qualitätsprotokollen.
+Die veröffentlichte Fassung verwendet relative Repository-Pfade und `external/` für lokale Werkzeuge und temporäre Dateien.
+Das [Migrationsverzeichnis](publication-migration.json) verbindet beide Fassungen anhand ihrer Größen und SHA-256-Prüfsummen.
+Der Replay verwendet das [damalige Screening-Manifest](screening-manifest.json).
+
 | Reihenfolge | Run / Maßnahme | Status |
 |---|---|---|
 | 1 | [o6_1a – UBB](../opus-o6-1a-audit-20261015/README.md) | Quellen-, Regeln-, Tabellen- und Eingabeprüfung dokumentiert; konkrete Fehler, Übernahme blockiert. |

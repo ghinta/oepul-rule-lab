@@ -10,9 +10,9 @@ Die zehn Manifestquellen sind anhand SHA-256 und Bytezahl gebunden. Acht gemeins
 
 ## Bindung und Ausführung
 
-Vollständige Bewertungen, Eingaben, Queries, vor Ausführung gesetzte Erwartungen, Beobachtungen und Originalbelege stehen in [measure.json](/workspace/scratch/opus-o6-1a-source-audit/docs/analysis/opus-run-review/measures/o6_9/measure.json). Eingefrorener SHA-256: `38766b92c57b78913d092cf7e6318edac5d14d9f5ff690bc406830aace49b9aa`. Der unabhängige abschließende Gesamtreplay und dessen Artefaktbindungen gehören zur getrennten Qualitätsprüfung.
+Vollständige Bewertungen, Eingaben, Queries, vor Ausführung gesetzte Erwartungen, Beobachtungen und Originalbelege stehen in [measure.json](docs/analysis/opus-run-review/measures/o6_9/measure.json). Eingefrorener SHA-256: `38766b92c57b78913d092cf7e6318edac5d14d9f5ff690bc406830aace49b9aa`. Der unabhängige abschließende Gesamtreplay und dessen Artefaktbindungen gehören zur getrennten Qualitätsprüfung.
 
-Jede neue Probe lädt `/tmp/issue-51-review-opa` mit `--strict-builtin-errors` und die vollständigen ursprünglichen Verzeichnisse `workspace/policy` sowie `workspace/data`. Native Gesamtquery: **`data.oepul.o6_9.decision`**, statische Daten: **`data.o6_9.*`**. Dateien und Namespaces werden nicht abgeflacht oder korrigiert; Typen und Zahlen werden nicht normalisiert. Erwartungen prüfen explizite Komponenten, Booleans oder Anzahlen mit `equals`; String-/Zahlmengen werden nicht als Regelobjekte behandelt.
+Jede neue Probe lädt `external/issue-51-review-opa` mit `--strict-builtin-errors` und die vollständigen ursprünglichen Verzeichnisse `workspace/policy` sowie `workspace/data`. Native Gesamtquery: **`data.oepul.o6_9.decision`**, statische Daten: **`data.o6_9.*`**. Dateien und Namespaces werden nicht abgeflacht oder korrigiert; Typen und Zahlen werden nicht normalisiert. Erwartungen prüfen explizite Komponenten, Booleans oder Anzahlen mit `equals`; String-/Zahlmengen werden nicht als Regelobjekte behandelt.
 
 Die positiven Tatsachenverträge sind ausdrücklich eng: aktuelle tatsächliche Ereignisse, eigene passende Flächen, echte Herkunft-/Zusammensetzungs-/Rationsbelege und keine bloß geratenen unbekannten Ausnahmen. Teilweise Rationshelferinputs behaupten keine vollständige Herde oder betriebsweite Förderfreigabe. Fehlend/null, Schema-Stress und die SQL-Projektion gehören zu Inputs. Nominelle Komponenten, lokale Diagnose, NAPV-Baseline und behördliche Auszahlung bleiben getrennt.
 
@@ -20,27 +20,27 @@ Vor dem Einfrieren wurden drei wörtliche Merkblattbelege an 15 Stellen von der 
 
 | Vollständig gelesenes Modul | Zeilen | SHA-256 |
 | --- | ---: | --- |
-| [application.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego) | 191 | `da9ac7e50a283eea0ed9a0acdc14de1cc3a7b0e28c5814ea41fda63d7ed641f8` |
-| [common.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/common.rego) | 59 | `e5598f7e6b1dafffbb0b60ac41d4364a6328625c6d1f28cab9d13a8264ea4b05` |
-| [decision.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/decision.rego) | 46 | `1c4cce90e0ee0a517feceb277571e9145d42d5ed5bdb6074e5c5272a1fb9c649` |
-| [general.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego) | 320 | `5fedb0ecf9e02164dc0124f06fbb92731ddd2d8489217a97f2711b1e242ca275` |
-| [participation.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/participation.rego) | 231 | `0bbcbef214d2d198b2dddffb722b31766ed198af26fb8fcadf10ed4085710040` |
-| [pig_feeding.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego) | 151 | `561f49e8065ce16549a2d34c7fe2681c007c830b5f0e33d92dbe074b0a2ecce3` |
-| [premium.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego) | 159 | `02cfb1292b4a9daa3121d02184ab4590b4799639aa10838010eec1c5c9480691` |
-| [separation.rego](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego) | 78 | `49805d26956cc07c27aefafb07c3a3731ba2ff0e84dc31e3af0916ddadd899a1` |
+| [application.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego) | 191 | `da9ac7e50a283eea0ed9a0acdc14de1cc3a7b0e28c5814ea41fda63d7ed641f8` |
+| [common.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/common.rego) | 59 | `e5598f7e6b1dafffbb0b60ac41d4364a6328625c6d1f28cab9d13a8264ea4b05` |
+| [decision.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/decision.rego) | 46 | `1c4cce90e0ee0a517feceb277571e9145d42d5ed5bdb6074e5c5272a1fb9c649` |
+| [general.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego) | 320 | `5fedb0ecf9e02164dc0124f06fbb92731ddd2d8489217a97f2711b1e242ca275` |
+| [participation.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/participation.rego) | 231 | `0bbcbef214d2d198b2dddffb722b31766ed198af26fb8fcadf10ed4085710040` |
+| [pig_feeding.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego) | 151 | `561f49e8065ce16549a2d34c7fe2681c007c830b5f0e33d92dbe074b0a2ecce3` |
+| [premium.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego) | 159 | `02cfb1292b4a9daa3121d02184ab4590b4799639aa10838010eec1c5c9480691` |
+| [separation.rego](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego) | 78 | `49805d26956cc07c27aefafb07c3a3731ba2ff0e84dc31e3af0916ddadd899a1` |
 
 | Gebundene Quelle | Lektüre | SHA-256 |
 | --- | --- | --- |
-| [20241011_srl_oepul_2023.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/legal/20241011_srl_oepul_2023.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `b9b8daabcde20d6dd3dfa58987aee5c481d8993fe4b6c752fe778bc9468d4798` |
-| [20241011_srl_oepul_2023_anhaenge.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/legal/20241011_srl_oepul_2023_anhaenge.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `1f608a5a43f1f93df5f8fd542233b37d312d11fd5d0fa5164d3bd8d4b60a119a` |
-| [gsp-av-fassung-vom-28012026.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/legal/gsp-av-fassung-vom-28012026.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `d01dd8024d9575da1ec094506744c3aa7b43d1f8f17552a6aab62f422a755c10` |
-| [napv-fassung-vom-28-10-2024.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf) | Neu vollständig: 42 Seiten | `6bec588cc818a8e6620f9abda47c4de0489e4cc65bdd20466595722ac0e0fc92` |
-| [2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `337f679255d85af31a4d55039b448420158e0647fd3f279153c0d67f4ec3e4b8` |
-| [2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `be5ae0458262511e840119e8e654f2b1331f510da87fe97506e38d49cb19bed4` |
-| [2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `6766adb41b9ae176b9aafb1db390f67bd25cbfcc9ce249012bbfc0d7b60acca4` |
-| [2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html](/workspace/scratch/opus-candidates-source/sources/oepul/notices/2026/2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `661072233da37d1ac62aba860e36173e83c98c85119bc6170c0a27dd7d7e435c` |
-| [o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf) | Neu vollständig: 9 Seiten | `c9319d5997e2803ba313c3cffd949b396903f5581be30c87bd21e159c2626349` |
-| [o6_allgemeine_teilnahmebedingungen_2026_04.pdf](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_allgemeine_teilnahmebedingungen_2026_04.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `89ad678a94ad109f6ba92563be4650dd0d36a6f3599506a187b56b1398dca120` |
+| [20241011_srl_oepul_2023.pdf](sources/oepul/legal/20241011_srl_oepul_2023.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `b9b8daabcde20d6dd3dfa58987aee5c481d8993fe4b6c752fe778bc9468d4798` |
+| [20241011_srl_oepul_2023_anhaenge.pdf](sources/oepul/legal/20241011_srl_oepul_2023_anhaenge.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `1f608a5a43f1f93df5f8fd542233b37d312d11fd5d0fa5164d3bd8d4b60a119a` |
+| [gsp-av-fassung-vom-28012026.pdf](sources/oepul/legal/gsp-av-fassung-vom-28012026.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `d01dd8024d9575da1ec094506744c3aa7b43d1f8f17552a6aab62f422a755c10` |
+| [napv-fassung-vom-28-10-2024.pdf](sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf) | Neu vollständig: 42 Seiten | `6bec588cc818a8e6620f9abda47c4de0489e4cc65bdd20466595722ac0e0fc92` |
+| [2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html](sources/oepul/notices/2026/2026-05-22__trockenheitsbedingte-ausnahmeregelungen-fuer-oepul-biodiversitaetsflaechen.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `337f679255d85af31a4d55039b448420158e0647fd3f279153c0d67f4ec3e4b8` |
+| [2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html](sources/oepul/notices/2026/2026-06-12__vorzeitiger-ausstieg-aus-der-oepul-massnahme-insektizidverzicht-wein-obst-und-hopfen-fuer-weinbaubetriebe-aufgrund-des-befallsdrucks-durch-die-amerikanische-rebzikade-moeglich.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `be5ae0458262511e840119e8e654f2b1331f510da87fe97506e38d49cb19bed4` |
+| [2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html](sources/oepul/notices/2026/2026-08-05__duerre-2026-erleichterungen-bei-oepul-und-bei-der-ausgleichszulage.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `6766adb41b9ae176b9aafb1db390f67bd25cbfcc9ce249012bbfc0d7b60acca4` |
+| [2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html](sources/oepul/notices/2026/2026-08-12__duerre-2026-erleichterungen-in-der-oepul-foerderungsabwicklung.html) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `661072233da37d1ac62aba860e36173e83c98c85119bc6170c0a27dd7d7e435c` |
+| [o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf) | Neu vollständig: 9 Seiten | `c9319d5997e2803ba313c3cffd949b396903f5581be30c87bd21e159c2626349` |
+| [o6_allgemeine_teilnahmebedingungen_2026_04.pdf](sources/oepul/originals/o6_allgemeine_teilnahmebedingungen_2026_04.pdf) | Identischer Hash zur früheren vollständigen Teamlektüre; aktueller Abgleich nach Zuständigkeit | `89ad678a94ad109f6ba92563be4650dd0d36a6f3599506a187b56b1398dca120` |
 
 ## Befunde
 
@@ -50,11 +50,11 @@ Tatsächlich wurden 40 m³ förderfähige Gülle vollständig mit Schleppschlauc
 
 Einordnung: `source_nominal_component`; Familie `EVENT_SEMANTICS`. Historische IDs: `O69-MB-010`, `O69-MB-042`.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 3](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Biogasgülle enthalten ist (z. B. Biogasgülle mit Speiseölresten), scheidet die gesamte Biogasgülle von der Förderfähigkeit aus.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Die Prämie für die bodennahe Gülleausbringung wird für maximal 50 m³ flüssigen Wirtschaftsdünger und Biogasgülle pro ha düngungswürdiger Acker- und Grünlandfläche gewährt. Die Prämienbegrenzung berechnet sich nach der düngungswürdigen und nicht nach der gedüngten Fläche.
 
@@ -66,11 +66,11 @@ Ein bekannter Nichtleguminosenbestand auf einer Brache trägt die kanonische Kat
 
 Einordnung: `source_area_component`; Familie `CROP_CLASSIFICATION`. Historische IDs: `O69-MB-044`.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Die düngungswürdige Fläche berechnet sich aus der Summe der Acker- und Grünlandflächen mit Stickstoffdüngebedarf gemäß der Nitrat-Aktionsprogramm- Verordnung. Leguminosenreinbestände (Sojabohnen, Erbsen, Ackerbohnen, Klee etc.) und Flächen mit gänzlichem Düngeverbot sind keine düngungswürdigen Flächen im Sinne dieser Maßnahme.
 
-[napv-fassung-vom-28-10-2024.pdf S. 12](/workspace/scratch/opus-candidates-source/sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf)
+[napv-fassung-vom-28-10-2024.pdf S. 12](sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf)
 
 > Stilllegungen/ Grünbrachen 0
 
@@ -82,7 +82,7 @@ NAPV § 2 Abs. 3 regelt sonstige Landwirtschaftsflächen unabhängig von der Fö
 
 Einordnung: `source_only_baseline_warning`; Familie `SOURCE_COVERAGE`. Historische IDs: `O69-NAPV-002`.
 
-[napv-fassung-vom-28-10-2024.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf)
+[napv-fassung-vom-28-10-2024.pdf S. 3](sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf)
 
 > Auf in den Abs. 1 und 2 nicht angeführten landwirtschaftlichen Nutzflächen ist das Ausbringen von leichtlöslichen stickstoffhältigen Düngemitteln vom 15. Oktober bis 15. Februar des Folgejahres verboten. Das Ausbringen von langsam löslichen stickstoffhältigen Düngemitteln ist vom 30. November bis 15. Februar des Folgejahres verboten.
 
@@ -94,19 +94,19 @@ Merkblatt Seite 6 betrifft tatsächlich im jeweiligen Kalenderjahr ausgebrachte 
 
 Einordnung: `source_temporal_coverage`; Familie `TEMPORAL_SCOPE`. Historische IDs: `O69-MB-016`, `O69-MB-023`, `O69-MB-034`, `O69-MB-035`, `O69-NAPV-002`.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 6](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 6](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Die im jeweiligen Förderjahr (Kalenderjahr) am Betrieb bodennah ausgebrachte Menge an Gülle, Jauche oder Biogasgülle ist je nach Ausbringungsverfahren (Schleppschlauch, Schleppschuh, Injektion) in m³ in der Beilage „MFA-Angaben“ des Mehrfachantrages zu beantragen.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 6](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 6](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Die im jeweiligen Förderjahr (Kalenderjahr) am Betrieb separierte Güllemenge ist in m³ in der Beilage „MFA-Angaben“ des Mehrfachantrages zu beantragen.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 3](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 3](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Über die bodennah ausgebrachte Menge und Art des flüssigen Wirtschaftsdüngers einschließlich Biogasgülle sowie des Ausbringungszeitpunktes und des Ausbringungsverfahrens sind chronologische, schlagbezogene Aufzeichnungen zu führen.
 
-[napv-fassung-vom-28-10-2024.pdf S. 2](/workspace/scratch/opus-candidates-source/sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf)
+[napv-fassung-vom-28-10-2024.pdf S. 2](sources/oepul/legal/napv-fassung-vom-28-10-2024.pdf)
 
 > Das Ausbringen von leichtlöslichen stickstoffhältigen Düngemitteln ist ab der Ernte der letzten Hauptfrucht – jedenfalls aber nach dem 15. Oktober – verboten. Abweichend davon ist das Ausbringen dieser Düngemittel bis 31. Oktober zulässig, a) auf Raps, Gerste oder Zwischenfrüchten, sofern der Anbau bis 15. Oktober erfolgt ist, b) auf im Folgejahr zu erntende oder mehrjährige Gemüsekulturen, sofern der Anbau bis 31. August erfolgt ist, c) auf im Folgejahr zu erntende oder mehrjährige Blühkulturen, die zur Saatgutvermehrung oder Heil- und Gewürzpflanzennutzung verwendet werden, sofern der Anbau bis 31. August erfolgt ist, oder d) auf Erdbeeren, sofern der Anbau bis 31. August erfolgt ist. 2. Das Ausbrin gen von langsam löslichen, stickstoffhältigen Düngemitteln ist ab dem 30. November verboten. 3. Der Zeitraum, in dem stickstoffhältige Düngemitteln nicht ausgebracht werden dürfen, endet am 15. Februar des Folgejahres. Abweichend davon ist das Ausbringen von stickstoffhältigen Düngemitteln auf Kulturen mit frühem Stickstoffbedarf wie Durum -Weizen, Raps und Gerste sowie für Kulturen unter Vlies oder Folie ab dem 1. Februar des Folgejahres wieder zulässig.
 
@@ -118,11 +118,11 @@ Verfahrens-, Dünger- und Ausgangsstoffschlüssel, die Übereinstimmung globaler
 
 Einordnung: `prepared_evidence_boundary`; Familie `EVIDENCE_CONTRACT`. Historische IDs: `O69-MB-007`, `O69-MB-009`, `O69-MB-014`, `O69-MB-017`, `O69-MB-021`, `O69-MB-026`, `O69-MB-028`.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 5](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 5](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Für die Berechnung der Rohproteingehalte von den Rationen sind die Ergebnisse von Futtermitteluntersuchungen heranzuziehen. Für nicht untersuchte Futtermittel sind Standardwerte für Proteingehalte aus der Fachliteratur und bei Fertigfuttermischungen die Proteingehalte gemäß Angaben des Futtermittelherstellers zu verwenden.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 5](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 5](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Bei dieser Maßnahmenkategorie muss bei allen am Betrieb gehaltenen Schweinen eine Fütterung mit folgenden Rohproteingrenzen je Kilogramm der Ration in der Trockenmasse (bei 88 % TM) eingehalten werden:
 
@@ -134,11 +134,11 @@ Die gelieferte SRL Seite 62 ordnet ungedeckte Jungsauen der Mastgruppe ab 50 kg 
 
 Einordnung: `supplied_source_version_boundary`; Familie `SOURCE_VERSION`. Historische IDs: `O69-SRL-001`, `O69-MB-009`, `O69-MB-027`.
 
-[20241011_srl_oepul_2023.pdf S. 62](/workspace/scratch/opus-candidates-source/sources/oepul/legal/20241011_srl_oepul_2023.pdf)
+[20241011_srl_oepul_2023.pdf S. 62](sources/oepul/legal/20241011_srl_oepul_2023.pdf)
 
 > a. Jung- und Mastschweinen ab 32 kg bis Mastende sowie Jungsauen nicht gedeckt ab 50 kg
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 5](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 5](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Ferkel zwischen 8 und 32 kg max. 166 g
 
@@ -154,11 +154,11 @@ Für sonst vollständig förderfähige Verfahrensmengen oberhalb der Grenze wäh
 
 Einordnung: `disclosed_interpretation_boundary`; Familie `INTERPRETATION_BOUNDARY`. Historische IDs: `O69-MB-042`, `O69-MB-044`.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Die Prämie für die bodennahe Gülleausbringung wird für maximal 50 m³ flüssigen Wirtschaftsdünger und Biogasgülle pro ha düngungswürdiger Acker- und Grünlandfläche gewährt. Die Prämienbegrenzung berechnet sich nach der düngungswürdigen und nicht nach der gedüngten Fläche.
 
-[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](/workspace/scratch/opus-candidates-source/sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
+[o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf S. 8](sources/oepul/originals/o6_9_ausbringung_fluessiger_wirtschaftsduenger_guelleseparation_2026_06.pdf)
 
 > Die düngungswürdige Fläche berechnet sich aus der Summe der Acker- und Grünlandflächen mit Stickstoffdüngebedarf gemäß der Nitrat-Aktionsprogramm- Verordnung. Leguminosenreinbestände (Sojabohnen, Erbsen, Ackerbohnen, Klee etc.) und Flächen mit gänzlichem Düngeverbot sind keine düngungswürdigen Flächen im Sinne dieser Maßnahme.
 
@@ -180,41 +180,41 @@ Exakt 35 zugewiesene historische IDs: **14 umgesetzt, 19 teilweise, 2 offen**. J
 
 | Historische ID | Bewertung | Tatsächlicher Code |
 | --- | --- | --- |
-| `O69-MB-004` | partial | [participation.rego:44](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/participation.rego:44) |
-| `O69-MB-005` | implemented | [pig_feeding.rego:12](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:12), [pig_feeding.rego:102](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:102) |
-| `O69-MB-006` | partial | [separation.rego:14](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:14), [pig_feeding.rego:12](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:12) |
-| `O69-MB-007` | partial | [application.rego:8](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:8), [application.rego:129](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:129) |
-| `O69-MB-008` | partial | [application.rego:46](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:46), [application.rego:147](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:147), [premium.rego:43](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:43) |
-| `O69-MB-009` | partial | [application.rego:10](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:10) |
-| `O69-MB-010` | partial | [application.rego:25](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:25), [premium.rego:43](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:43) |
-| `O69-MB-011` | implemented | [application.rego:46](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:46), [application.rego:143](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:143) |
-| `O69-MB-013` | implemented | [application.rego:107](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:107), [application.rego:174](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:174) |
-| `O69-MB-014` | partial | [application.rego:4](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:4), [application.rego:120](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:120) |
-| `O69-MB-015` | implemented | [application.rego:6](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:6), [application.rego:125](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:125) |
-| `O69-MB-016` | partial | [application.rego:51](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:51), [application.rego:151](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:151), [general.rego:278](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:278) |
-| `O69-MB-017` | partial | [application.rego:72](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:72) |
-| `O69-MB-018` | implemented | [application.rego:178](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:178) |
-| `O69-MB-019` | implemented | [application.rego:183](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:183), [general.rego:286](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:286) |
-| `O69-MB-020` | implemented | [application.rego:138](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:138) |
-| `O69-MB-021` | partial | [separation.rego:8](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:8), [separation.rego:41](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:41) |
-| `O69-MB-022` | implemented | [separation.rego:6](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:6), [separation.rego:46](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:46), [premium.rego:58](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:58) |
-| `O69-MB-023` | partial | [separation.rego:50](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:50), [general.rego:282](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:282) |
-| `O69-MB-024` | implemented | [separation.rego:69](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:69) |
-| `O69-MB-025` | implemented | [separation.rego:74](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:74), [application.rego:189](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:189), [general.rego:286](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:286) |
-| `O69-MB-026` | partial | [pig_feeding.rego:23](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:23), [pig_feeding.rego:68](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:68), [pig_feeding.rego:113](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:113) |
-| `O69-MB-027` | implemented | [pig_feeding.rego:41](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:41) |
-| `O69-MB-028` | partial | [pig_feeding.rego:75](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:75), [pig_feeding.rego:128](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:128) |
-| `O69-MB-029` | implemented | [pig_feeding.rego:62](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:62), [pig_feeding.rego:133](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:133), [general.rego:318](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:318) |
-| `O69-MB-034` | partial | [participation.rego:28](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/participation.rego:28), [application.rego:94](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:94) |
-| `O69-MB-035` | partial | [separation.rego:4](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:4), [separation.rego:50](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:50) |
-| `O69-MB-041` | implemented | [premium.rego:4](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:4), [premium.rego:50](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:50) |
-| `O69-MB-042` | unresolved | [premium.rego:19](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:19) |
-| `O69-MB-043` | partial | [separation.rego:13](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:13), [premium.rego:58](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:58) |
-| `O69-MB-044` | partial | [premium.rego:19](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:19) |
-| `O69-MB-045` | partial | [pig_feeding.rego:95](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:95), [premium.rego:65](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:65) |
-| `O69-SRL-001` | unresolved | [pig_feeding.rego:10](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:10), [pig_feeding.rego:41](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:41) |
-| `O69-NAPV-002` | partial | [general.rego:140](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:140), [general.rego:249](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:249) |
-| `O69-NAPV-003` | implemented | [general.rego:196](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:196), [general.rego:253](/workspace/scratch/opus-candidates-source/runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:253) |
+| `O69-MB-004` | partial | [participation.rego:44](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/participation.rego:44) |
+| `O69-MB-005` | implemented | [pig_feeding.rego:12](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:12), [pig_feeding.rego:102](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:102) |
+| `O69-MB-006` | partial | [separation.rego:14](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:14), [pig_feeding.rego:12](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:12) |
+| `O69-MB-007` | partial | [application.rego:8](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:8), [application.rego:129](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:129) |
+| `O69-MB-008` | partial | [application.rego:46](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:46), [application.rego:147](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:147), [premium.rego:43](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:43) |
+| `O69-MB-009` | partial | [application.rego:10](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:10) |
+| `O69-MB-010` | partial | [application.rego:25](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:25), [premium.rego:43](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:43) |
+| `O69-MB-011` | implemented | [application.rego:46](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:46), [application.rego:143](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:143) |
+| `O69-MB-013` | implemented | [application.rego:107](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:107), [application.rego:174](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:174) |
+| `O69-MB-014` | partial | [application.rego:4](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:4), [application.rego:120](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:120) |
+| `O69-MB-015` | implemented | [application.rego:6](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:6), [application.rego:125](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:125) |
+| `O69-MB-016` | partial | [application.rego:51](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:51), [application.rego:151](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:151), [general.rego:278](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:278) |
+| `O69-MB-017` | partial | [application.rego:72](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:72) |
+| `O69-MB-018` | implemented | [application.rego:178](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:178) |
+| `O69-MB-019` | implemented | [application.rego:183](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:183), [general.rego:286](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:286) |
+| `O69-MB-020` | implemented | [application.rego:138](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:138) |
+| `O69-MB-021` | partial | [separation.rego:8](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:8), [separation.rego:41](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:41) |
+| `O69-MB-022` | implemented | [separation.rego:6](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:6), [separation.rego:46](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:46), [premium.rego:58](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:58) |
+| `O69-MB-023` | partial | [separation.rego:50](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:50), [general.rego:282](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:282) |
+| `O69-MB-024` | implemented | [separation.rego:69](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:69) |
+| `O69-MB-025` | implemented | [separation.rego:74](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:74), [application.rego:189](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:189), [general.rego:286](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:286) |
+| `O69-MB-026` | partial | [pig_feeding.rego:23](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:23), [pig_feeding.rego:68](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:68), [pig_feeding.rego:113](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:113) |
+| `O69-MB-027` | implemented | [pig_feeding.rego:41](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:41) |
+| `O69-MB-028` | partial | [pig_feeding.rego:75](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:75), [pig_feeding.rego:128](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:128) |
+| `O69-MB-029` | implemented | [pig_feeding.rego:62](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:62), [pig_feeding.rego:133](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:133), [general.rego:318](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:318) |
+| `O69-MB-034` | partial | [participation.rego:28](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/participation.rego:28), [application.rego:94](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/application.rego:94) |
+| `O69-MB-035` | partial | [separation.rego:4](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:4), [separation.rego:50](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:50) |
+| `O69-MB-041` | implemented | [premium.rego:4](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:4), [premium.rego:50](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:50) |
+| `O69-MB-042` | unresolved | [premium.rego:19](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:19) |
+| `O69-MB-043` | partial | [separation.rego:13](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/separation.rego:13), [premium.rego:58](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:58) |
+| `O69-MB-044` | partial | [premium.rego:19](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:19) |
+| `O69-MB-045` | partial | [pig_feeding.rego:95](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:95), [premium.rego:65](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/premium.rego:65) |
+| `O69-SRL-001` | unresolved | [pig_feeding.rego:10](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:10), [pig_feeding.rego:41](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/pig_feeding.rego:41) |
+| `O69-NAPV-002` | partial | [general.rego:140](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:140), [general.rego:249](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:249) |
+| `O69-NAPV-003` | implemented | [general.rego:196](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:196), [general.rego:253](runs/v2-o6_9-opus-5.5-high-20261003/workspace/policy/o6_9/general.rego:253) |
 
 ## Neue Proben
 

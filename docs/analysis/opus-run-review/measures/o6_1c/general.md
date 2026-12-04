@@ -2,7 +2,7 @@
 
 Dieses Teilreview prüft ausschließlich den eingefrorenen Run `v2-o6_1c-opus-5.5-high-20261009` auf Commit `e009eed4a83ff076b26eba33ac433ac2b0642621`. Es sammelt Befunde für das gemeinsame öffentliche Entwicklungsreview. Es verändert weder historische Regeln noch Profile, Quellen, App oder Laufzeit und ist keine fachliche Abnahme durch Domainexpert:innen.
 
-Vollständig geprüft wurden `application.rego`, `eligibility.rego`, `general.rego` und `sanctions.rego` einschließlich der für ihre Wirkung nötigen Schnittstellen zu `common`, `decision` und `premium`. Die zugehörigen 48 Katalogregeln sind in [general.json](/workspace/scratch/opus-o6-1a-source-audit/docs/analysis/opus-run-review/measures/o6_1c/general.json) einzeln bewertet: 9 sind unter dem dokumentierten Eingabevertrag umgesetzt, 25 teilweise umgesetzt und 14 nur im Katalog vorhanden. APP-013 hat trotz leerer Symbolzuordnung einen korrekten impliziten Effekt über APP-001; eine leere Symbolspalte wird deshalb nicht pauschal als fehlende Umsetzung gewertet.
+Vollständig geprüft wurden `application.rego`, `eligibility.rego`, `general.rego` und `sanctions.rego` einschließlich der für ihre Wirkung nötigen Schnittstellen zu `common`, `decision` und `premium`. Die zugehörigen 48 Katalogregeln sind in [general.json](docs/analysis/opus-run-review/measures/o6_1c/general.json) einzeln bewertet: 9 sind unter dem dokumentierten Eingabevertrag umgesetzt, 25 teilweise umgesetzt und 14 nur im Katalog vorhanden. APP-013 hat trotz leerer Symbolzuordnung einen korrekten impliziten Effekt über APP-001; eine leere Symbolspalte wird deshalb nicht pauschal als fehlende Umsetzung gewertet.
 
 ## Quellen und tatsächliche Lesedeckung
 

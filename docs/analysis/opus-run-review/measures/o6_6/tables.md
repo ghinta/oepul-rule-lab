@@ -91,7 +91,7 @@ Positive Umsetzungen bleiben ausdrücklich festgehalten: Tabellenjahrwahl und Pr
 
 Die drei Synonymproben benennen ihren bedingten Eingabevertrag. Der fiktive Sortentoken stipuliert ausschließlich einen externen positiven Zulassungsnachweis und behauptet keine echte neue Sorte oder erfolgte Registeränderung. Das ist eine Schnittstellenkontrolle, kein erfundenes Pflanzen-Gold. Isolierte Reinsaat-Klassifikationen behaupten keine gleichzeitig erfüllte Mindestmischung. Im positiven Direkt-/Mulch-/Strip-Till-Fall stimmen Folgesaat- und Beseitigungsdatum überein.
 
-Keine eigene OPA-Ausführung und keine Änderungen an historischen Daten, Quellen, Profilen, Regeln oder Pins. Root/QC führen nach explizitem Freeze den gemeinsamen Replay mit /tmp/issue-51-review-opa und den ursprünglichen Daten-/Policy-Verzeichnissen aus. Keine Typnormalisierung oder flache Ersatzladung. GSP-AV fehlt im historischen Quellenpaket; frühere Lektüre bleibt zusätzlicher Kontext und wird nicht rückwirkend als geliefertes Generationsorakel verwendet. Numerische Laufzeiteffekte bleiben von richtigen Originalwerten getrennt.
+Keine eigene OPA-Ausführung und keine Änderungen an historischen Daten, Quellen, Profilen, Regeln oder Pins. Root/QC führen nach explizitem Freeze den gemeinsamen Replay mit external/issue-51-review-opa und den ursprünglichen Daten-/Policy-Verzeichnissen aus. Keine Typnormalisierung oder flache Ersatzladung. GSP-AV fehlt im historischen Quellenpaket; frühere Lektüre bleibt zusätzlicher Kontext und wird nicht rückwirkend als geliefertes Generationsorakel verwendet. Numerische Laufzeiteffekte bleiben von richtigen Originalwerten getrennt.
 
 | Native Datendatei | Bytes | SHA-256 |
 |---|---:|---|

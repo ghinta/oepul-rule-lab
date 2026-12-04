@@ -17,11 +17,11 @@ Repository-Pins geprüft. Die Erzeugung einer Bindung behauptet keine
 abgeschlossene Quellenlektüre.
 
 ```bash
-python3 docs/analysis/opus-run-review/audit_runner.py --measure o6_1b --candidate-root /workspace/scratch/opus-candidates-source --bind
-python3 docs/analysis/opus-run-review/audit_runner.py --measure o6_1b --candidate-root /workspace/scratch/opus-candidates-source --opa /tmp/issue-51-review-opa --write
-python3 docs/analysis/opus-run-review/audit_runner.py --measure o6_1b --candidate-root /workspace/scratch/opus-candidates-source --opa /tmp/issue-51-review-opa --verify
-python3 docs/analysis/opus-run-review/audit_runner.py --all --candidate-root /workspace/scratch/opus-candidates-source --opa /tmp/issue-51-review-opa --verify
-python3 tools/validate_opus_run_review.py --candidate-root /workspace/scratch/opus-candidates-source --opa /tmp/issue-51-review-opa
+python3 docs/analysis/opus-run-review/audit_runner.py --measure o6_1b --candidate-root . --bind
+python3 docs/analysis/opus-run-review/audit_runner.py --measure o6_1b --candidate-root . --opa external/issue-51-review-opa --write
+python3 docs/analysis/opus-run-review/audit_runner.py --measure o6_1b --candidate-root . --opa external/issue-51-review-opa --verify
+python3 docs/analysis/opus-run-review/audit_runner.py --all --candidate-root . --opa external/issue-51-review-opa --verify
+python3 tools/validate_opus_run_review.py --candidate-root . --opa external/issue-51-review-opa
 ```
 
 `--bind` schreibt ausdrücklich `measures/<measure>/binding.json`; `--write`
@@ -163,8 +163,8 @@ in der Fixture ausdrücklich vorhanden sein.
 ## Verfasserteile gemeinsam sammeln
 
 ```bash
-python3 docs/analysis/opus-run-review/collect_review.py --measure o6_1b --candidate-root /workspace/scratch/opus-candidates-source
-python3 docs/analysis/opus-run-review/collect_review.py --measure o6_1b --candidate-root /workspace/scratch/opus-candidates-source --complete
+python3 docs/analysis/opus-run-review/collect_review.py --measure o6_1b --candidate-root .
+python3 docs/analysis/opus-run-review/collect_review.py --measure o6_1b --candidate-root . --complete
 ```
 
 Der Sammler verarbeitet `core.json`, `general.json`, `measure.json`,

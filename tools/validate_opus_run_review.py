@@ -214,6 +214,24 @@ def validate_dossier(root, entry, opa):
                        f"{measure}: reproduced observations differ")
 
 
+def validate_published_evidence():
+    migration = runner.read_json(HERE / "publication-migration.json")
+    published = {}
+    for entry in migration["files"]:
+        path = entry["path"]
+        runner.require(path not in published, f"Duplicate migration entry: {path}")
+        runner.check_record(REPO, {"path": path, **entry["published"]})
+        published[path] = entry["original"]
+    synthesis = runner.read_json(HERE / "cross-run-matrix-provenance.json")
+    for record in synthesis["evidence_files"]:
+        path = record["path"]
+        if path in published:
+            runner.require(published[path] == {"bytes": record["bytes"], "sha256": record["sha256"]},
+                           f"Historical synthesis binding differs: {path}")
+        else:
+            runner.check_record(REPO, record)
+
+
 def validate_queue():
     """Validate selection and sequential progress, without promoting any entry."""
     queue = runner.read_json(HERE / "queue.json")
@@ -265,6 +283,7 @@ def main():
     root = args.candidate_root.resolve()
     opa = args.opa.resolve() if args.opa else None
     queue = validate_queue()
+    validate_published_evidence()
     entries = queue["entries"]
     if args.measure:
         runner.require(args.measure in {item["measure_id"] for item in entries}, "Unknown requested measure")

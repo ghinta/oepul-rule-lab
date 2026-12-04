@@ -19,7 +19,8 @@ import tempfile
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
-MANIFEST = REPO / "docs/analysis/opus-screening-20261011/manifest.json"
+# The screening report on main has since migrated its publication metadata.
+MANIFEST = HERE / "screening-manifest.json"
 MANIFEST_SHA256 = "575194a57dd09e52b52adc05de229abc7584414b32b5fadef36a9b83d4368f55"
 NAMESPACE_REFERENCE = REPO / "docs/analysis/opus-screening-20261011/results/o6_1b.json"
 NAMESPACE_REFERENCE_SHA256 = "0524f1d079bd06744b1a877f23af3c2adf0ff4c124146c6ba588e4fc7b8d4658"

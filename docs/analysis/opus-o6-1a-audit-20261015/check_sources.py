@@ -69,15 +69,19 @@ def main():
         pages = sources[Path(ref["source"]).name]
         probe_sources.append({"source_id": key, "page": ref["page"],
                               "match": match(ref["quote"], pages[(ref["page"] or 1) - 1])})
-    result = {"kind": "quote-location-check-not-semantic-approval", "pypdf_version": pypdf.__version__,
+    result = {"kind": "quote-location-check-not-semantic-approval",
               "original_references": located, "development_source_evidence": probe_sources,
               "limitations": "Compact matching tolerates typography/punctuation and PDF extraction. A located heading does not verify table values or the claimed legal consequence."}
-    data = (json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n").encode()
     path = HERE / "source-check.json"
     if args.verify:
-        assert data == path.read_bytes()
+        recorded = json.loads(path.read_text())
+        # Keep the original extractor version as provenance in the stored report.
+        recorded.pop("pypdf_version")
+        if result != recorded:
+            raise SystemExit("Quote-location results differ from the recorded source check.")
     else:
-        path.write_bytes(data)
+        result["pypdf_version"] = pypdf.__version__
+        path.write_text(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
     missing = [x for x in [*located, *probe_sources] if x["match"] == "not_found"]
     print(json.dumps({"historical_citations": len(located), "probe_evidence": len(probe_sources), "unlocated": missing}))
     assert not missing, "Inspect unlocated quotes; never infer semantic correctness from a match."

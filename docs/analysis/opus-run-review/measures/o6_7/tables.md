@@ -121,7 +121,7 @@ Die elf Zwischenfruchtparameter, sechs Vertragsparameter, acht Prämienparameter
 
 Bei leeren Kombinationspaaren ist die Auswahl ausdrücklich bedingt: Die andere Prämie bleibt beansprucht, deshalb wird die eigene Immergrün-Prämie ausgeschlossen. Die Matrix allein entscheidet nicht, welche Zahlung zu streichen ist. Damit wird die native Annahme kontrolliert, ohne eine unbelegte universelle Zahlungsauswahl zu erfinden. Die konkreten Sanktions-/Auswahlfolgen werden im allgemeinen Teil derselben Maßnahmenprüfung zusammengeführt.
 
-Keine historischen Quellen, Profile, Daten, Regeln oder Laufzeitpins geändert. Root/QC führen nach explizitem Freeze den gemeinsamen Replay mit /tmp/issue-51-review-opa und den ursprünglichen Daten-/Policy-Verzeichnissen aus. GSP-AV fehlt im historischen Paket; frühere Lektüre bleibt zusätzlicher Kontext und wird nicht rückwirkend als geliefertes Generationsorakel benutzt. Numerische Effekte des unveränderten Pins bleiben von der Originalwerteprüfung getrennt.
+Keine historischen Quellen, Profile, Daten, Regeln oder Laufzeitpins geändert. Root/QC führen nach explizitem Freeze den gemeinsamen Replay mit external/issue-51-review-opa und den ursprünglichen Daten-/Policy-Verzeichnissen aus. GSP-AV fehlt im historischen Paket; frühere Lektüre bleibt zusätzlicher Kontext und wird nicht rückwirkend als geliefertes Generationsorakel benutzt. Numerische Effekte des unveränderten Pins bleiben von der Originalwerteprüfung getrennt.
 
 | Native Datendatei | Bytes | SHA-256 |
 |---|---:|---|

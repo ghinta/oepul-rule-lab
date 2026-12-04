@@ -131,7 +131,7 @@ Es wird aus einem lokalen Verstoß weder ein pauschaler vollständiger Prämienv
 
 Die vollständigen Inputs und lokalen Sollwerte wurden vor der nativen Ausführung gespeichert. Eine erste Enumprüfung fand in zwei noch nicht eingefrorenen BIO-Gruppenkontrollen den falschen Entwurfswert `permanent_crops`. Er wurde durch den tatsächlichen Proposalwert `wine_fruit_hop` ersetzt. Beide Sollwerte bleiben 1; Queries und fachliche Tatsachen änderten sich nicht. Die Korrekturledger enthält den zuvor gesicherten Draft-SHA sowie die exakten Vorher-/Nachher-Inputhashes. Anschließend wurden alle 130 Fälle vollständig neu ausgeführt.
 
-Die Ausführung verwendet den fest gebundenen `/tmp/issue-51-review-opa`, `--strict-builtin-errors` und die vollständigen ursprünglichen Verzeichnisse `workspace/policy` und `workspace/data`. Keine Policyänderung, kein Flattening und keine Typnormalisierung. Die fachlichen Abfragen verwenden `data.oepul.o6_11`; Rohdaten liegen unter `data.o6_11`.
+Die Ausführung verwendet den fest gebundenen `external/issue-51-review-opa`, `--strict-builtin-errors` und die vollständigen ursprünglichen Verzeichnisse `workspace/policy` und `workspace/data`. Keine Policyänderung, kein Flattening und keine Typnormalisierung. Die fachlichen Abfragen verwenden `data.oepul.o6_11`; Rohdaten liegen unter `data.o6_11`.
 
 Ein unabhängig gefundener gültiger `exit_date=null`-Wert kann die Hauptentscheidung in `year_of` abbrechen; Inputs besitzt diesen Fehler. Die positiven Fälle ohne Austrittsantrag lassen ausschließlich dieses optionale Datumsfeld bewusst weg. Eine abgeänderte Policy oder ein Reparaturadapter wird nicht benutzt.
 
