@@ -77,7 +77,8 @@ def main():
         recorded = json.loads(path.read_text())
         # Keep the original extractor version as provenance in the stored report.
         recorded.pop("pypdf_version")
-        if result != recorded:
+        # Compare JSON types too: Python considers True equal to page number 1.
+        if json.dumps(result, sort_keys=True) != json.dumps(recorded, sort_keys=True):
             raise SystemExit("Quote-location results differ from the recorded source check.")
     else:
         result["pypdf_version"] = pypdf.__version__
