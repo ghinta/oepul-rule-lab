@@ -183,6 +183,8 @@ late_clearing(e) if {
 	date_ns(e.date) > md_ns(year_of(e.date), params.late_clearing_after_month_day)
 }
 
+evaluation_date_ns := date_ns(object.get(input, ["evaluation", "as_of"], sprintf("%d-12-31", [year])))
+
 # Rodung nach dem 15.09.: Fläche darf bis 15.05. des Folgejahres unbegrünt bleiben
 late_clearing_deadline_ns(e) := md_ns(year_of(e.date) + 1, params.late_clearing_ungreened_until_month_day)
 
@@ -201,7 +203,7 @@ establishment_between(p, from_ns, to_ns) if {
 
 reestablished(p, e) if {
 	late_clearing(e)
-	establishment_between(p, date_ns(e.date), late_clearing_deadline_ns(e))
+	establishment_between(p, date_ns(e.date), min_num(evaluation_date_ns, late_clearing_deadline_ns(e)))
 }
 
 reestablished(p, e) if {
@@ -209,17 +211,10 @@ reestablished(p, e) if {
 	establishment_between(p, date_ns(e.date), regular_deadline_ns(p, e))
 }
 
-# Neuanlage bis 15.05. des Folgejahres liegt ggf. außerhalb der Jahresaufzeichnungen:
-# nur prüfen, wenn Folgejahr-Ereignisse vorliegen oder die Frist im Auswertungsjahr endet (Annahme A-07)
-late_clearing_pending(p, e) if {
+# Der 15. Mai zählt zur Frist. Andere Arbeiten am Schlag verkürzen sie nicht.
+late_clearing_window_open(e) if {
 	late_clearing(e)
-
-	# O610-MEASURE-02: a completed deadline cannot remain pending forever.
-	late_clearing_deadline_ns(e) > date_ns(object.get(input, ["evaluation", "as_of"], sprintf("%d-12-31", [year])))
-	count([r |
-		some r in events(p)
-		year_of(r.date) > year_of(e.date)
-	]) == 0
+	evaluation_date_ns <= late_clearing_deadline_ns(e)
 }
 
 obligation_violations contains {
@@ -231,7 +226,7 @@ obligation_violations contains {
 	some e in events(p)
 	destructive_event(e)
 	not reestablished(p, e)
-	not late_clearing_pending(p, e)
+	not late_clearing_window_open(e)
 	rule_id := tillage_rule_id(e)
 }
 
@@ -243,7 +238,8 @@ pending_reestablishments contains {
 } if {
 	some p in greening_parcels
 	some e in events(p)
-	late_clearing_pending(p, e)
+	late_clearing_window_open(e)
+	date_ns(e.date) <= evaluation_date_ns
 	not reestablished(p, e)
 }
 

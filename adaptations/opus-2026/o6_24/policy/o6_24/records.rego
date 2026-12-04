@@ -88,5 +88,10 @@ plot_record_missing[p.parcel_id] contains sprintf("Düngung %v: product_name", [
 	some p in area_arable_parcels
 	some a in applications_of(p)
 	a.fertilizer_type == "mineral"
-	object.get(a, "product_name", null) == null
+	not has_product_name(a)
+}
+
+has_product_name(a) if {
+	is_string(a.product_name)
+	trim_space(a.product_name) != ""
 }

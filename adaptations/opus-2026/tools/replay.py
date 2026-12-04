@@ -77,6 +77,46 @@ def evaluate(opa, root, measure, fixture, case, bundle=None):
             'passed': all(c['passed'] for c in checks)}
 
 
+def reviewed_fixtures(root, directory, measures):
+    status = json.loads((root / 'correction-status.json').read_text())
+    inventory = {m['measure_id']: m for m in status['measures']}
+    selected = set(measures) if measures else set(inventory)
+    if selected - inventory.keys():
+        raise ValueError(f'Unknown measures: {sorted(selected - inventory.keys())}')
+    if not measures:
+        available = {path.stem for path in directory.glob('*.json')}
+        if available != selected:
+            raise ValueError(f'Fixture inventory differs: {sorted(available ^ selected)}')
+    for measure in sorted(selected):
+        path = directory / f'{measure}.json'
+        fixture = json.loads(path.read_text())
+        if fixture['measure_id'] != measure or not (root / measure / 'policy').is_dir():
+            raise ValueError(f'Fixture or policy does not match {measure}')
+        entry = inventory[measure]
+        listed = (entry['newly_met_audit_cases'] + entry['preserved_controls']
+                  + entry.get('additional_integration_regressions', []))
+        cases = fixture['cases']
+        ids = [case['case_id'] for case in cases]
+        if (not cases or sorted(ids) != sorted(listed) or len(set(ids)) != len(ids)
+                or len(cases) != entry['regression_case_count']):
+            raise ValueError(f'Case inventory differs for {measure}: {sorted(set(ids) ^ set(listed))}')
+        for case in cases:
+            if not case.get('expectations'):
+                raise ValueError(f"Missing expectations for {measure}/{case['case_id']}")
+        yield path, measure, fixture
+
+
+def diagnostic_fixtures(root, directory, measures):
+    paths = sorted(directory.glob('*/development-probes.json')) + sorted(directory.glob('*.json'))
+    for path in paths:
+        fixture = json.loads(path.read_text())
+        measure = fixture.get('measure_id', path.parent.name)
+        if measures and measure not in measures:
+            continue
+        if (root / measure / 'policy').exists() and 'cases' in fixture:
+            yield path, measure, fixture
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--opa', required=True)
@@ -88,16 +128,10 @@ def main():
     parser.add_argument('--bundle', type=Path)
     parser.add_argument('--diagnostic', action='store_true')
     args = parser.parse_args()
-    fixtures = sorted(args.fixtures.glob('*/development-probes.json'))
-    fixtures += sorted(args.fixtures.glob('*.json'))
+    load_fixtures = diagnostic_fixtures if args.diagnostic else reviewed_fixtures
+    fixtures = list(load_fixtures(args.root, args.fixtures, args.measure))
     reports = []
-    for path in fixtures:
-        fixture = json.loads(path.read_text())
-        measure = fixture.get('measure_id', path.parent.name)
-        if args.measure and measure not in args.measure:
-            continue
-        if not (args.root / measure / 'policy').exists() or 'cases' not in fixture:
-            continue
+    for path, measure, fixture in fixtures:
         with ThreadPoolExecutor(max_workers=args.jobs) as pool:
             cases = list(pool.map(lambda c: evaluate(args.opa, args.root, measure, fixture, c, args.bundle), fixture['cases']))
         failed = sum(not c['passed'] for c in cases)

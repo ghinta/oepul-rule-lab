@@ -30,6 +30,9 @@ def check(candidate, output):
     for measure in status['measures']:
         fixture = json.loads((ROOT / 'tests' / (measure['measure_id'] + '.json')).read_text())
         selected = measure['newly_met_audit_cases'] + measure.get('additional_integration_regressions', [])
+        missing = set(selected) - {case['case_id'] for case in fixture['cases']}
+        if missing:
+            raise ValueError(f"Missing evidence cases for {measure['measure_id']}: {sorted(missing)}")
         for case in fixture['cases']:
             if case['case_id'] not in selected:
                 continue

@@ -10,7 +10,7 @@ Ausgangspunkt ist der unveränderte Kandidatenstand
 `41470a2284c9b1553db6c573b7e8da31a9343143` ([Audit-PR #111](https://github.com/ghinta/oepul-rule-lab/pull/111)).
 `lineage.json` bindet jeden übernommenen und angepassten Artefakt-Hash.
 [`changes.patch`](changes.patch) zeigt ausschließlich die eigentlichen Regeländerungen
-gegen den unveränderten Kandidaten (1.321 Diff-Zeilen).
+gegen den unveränderten Kandidaten (1.371 Diff-Zeilen).
 Originalquellen, Canonical Farm Profile und historische Runs bleiben unverändert.
 
 ## Umgesetzte Korrekturen
@@ -28,7 +28,7 @@ Originalquellen, Canonical Farm Profile und historische Runs bleiben unveränder
 | 7 | Dürre erleichtert bestimmte 30-/50-Tage-Fristen, nicht die unmittelbare Erneuerung; ungerundete 85-%-Grenze; Pflegeregel am Anlagetag |
 | 8 | Physische Fläche nicht mehrfach für AH/BAW/US zählen; unzulässige betriebliche Kombination 6 und 7 melden |
 | 9 | Brache bleibt ohne N-Bedarf; ausgeschlossene Biogasmenge dem bekannten Verfahren zuordnen; offene Kappungszuordnung liefert keinen erfundenen Betrag; künftiger Einstieg und Vertragsablauf; NAPV auf sonstigen landwirtschaftlichen Flächen |
-| 10 | Nachweislich zerstörende Tiefenlockerung/Neupflanzung; abgelaufene Wiederbegrünungsfrist bleibt nicht dauerhaft „ausständig“ |
+| 10 | Nachweislich zerstörende Tiefenlockerung/Neupflanzung; Wiederbegrünungsfrist bis einschließlich 15. Mai, ausgewertet zum Stichtag |
 | 11 | BIO-Anwendung zusätzlich zur chemisch-synthetischen Herbizidanwendung berücksichtigen |
 | 12 | Antrag auf Rebzikaden-Ausstieg ist keine Genehmigung; gemischte BIO-/CSI-Anwendung |
 | 13 | Ausschließlich Verkaufs-/Schau-/Lagerfläche erfüllt keine Mindestteilnahme |
@@ -42,14 +42,14 @@ Originalquellen, Canonical Farm Profile und historische Runs bleiben unveränder
 | 21 | Tiere ohne bekanntes Gewicht verschwinden nicht aus der Mindestflächen-Untergrenze |
 | 22 | Bekannter Nichterfüllung im gesamten Haltungsintervall keine förderfähigen Köpfe zuordnen; nicht teilnehmende Gruppen und Zuschläge getrennt behandeln; GVO/unkupiert/Kompost-Zuschlag entfällt bei bekanntem Gegenbeleg, gültige Basis bleibt erhalten |
 | 23 | Unverändert eingebunden; insbesondere Reihenfolge der Flächenobergrenze bleibt fachlich zu klären |
-| 24 | Nmin bei Gemüse außerhalb der Prämientabelle; kein künftiger Wasserbefund; fehlenden Mineraldünger-Produktnamen melden |
+| 24 | Nmin bei Gemüse außerhalb der Prämientabelle; kein künftiger Wasserbefund; fehlende und leere Mineraldünger-Handelsnamen melden |
 
 103 zuvor nicht erfüllte Audit-Erwartungssätze werden jetzt erfüllt. Das sind
-**keine 103 unabhängigen Fehler**. Insgesamt sind 391 öffentliche
+**keine 103 unabhängigen Fehler**. Insgesamt sind 401 öffentliche
 Komponenten-/Integrationsfälle eingefroren. Ein erfüllter Test schließt weder
 seine ganze Befundfamilie noch die gesamte Maßnahme fachlich ab.
 `correction-status.json` nennt die Fälle, `tests/` enthält Eingaben, Erwartungen
-und Belege. `verification/source-quotes.json` verifiziert 255 Zitatstellen in den
+und Belege. `verification/source-quotes.json` verifiziert 265 Zitatstellen in den
 hashgebundenen Originalen. Tabellen werden mit `pdftotext -layout` und `-raw`
 extrahiert; nur Leerraum und Soft-Hyphen werden normalisiert.
 
